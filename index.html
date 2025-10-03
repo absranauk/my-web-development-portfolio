@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website-2</title>
+       <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+<!-- Free Font Awesome (v6) CDN -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-p1...replace_with_actual_integrity_if_needed..."
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+
+<body class="text-gray-50 overflow-x-hidden">
+    <!-- Nav Section -->
+    <nav class="p-5 bg-gray-950 border-b-4 border-gray-900">
+        <div class="container max-w-screen-xl px-4 mx-auto flex flex-wrap justify-between items-center">
+            <!-- Logo Section/ Left Side -->
+            <div>
+                <i class="fa-brands fa-squarespace text-6xl text-purple-700 hover:text-gray-50"></i>
+            </div>
+            <!-- Hamburger Icon Button (Only visible on mobile) -->
+            <button id="menu-btn" class="sm:hidden text-3xl text-white">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <!-- Nav Links section/ Middle Side -->
+            <div id="menu" class="hidden sm:flex sm:flex-row sm:items-center bg-gray-950 sm:w-auto mt-4 sm:mt-0">
+                <ul class=" flex flex-col sm:flex-row gap-10 text-base md:text-lg font-serif">
+                    <li class="hover:text-purple-700 transition-colors duration-300 ease-in-out"><a href="#">Home</a></li>
+                    <li class="hover:text-purple-700"><a href="#">Contact Us</a></li>
+                    <li class="hover:text-purple-700"><a href="#">About Us</a></li>
+                    <li class="hover:text-purple-700"><a href="#">Skills</a></li>
+                    <li class="hover:text-purple-700"><a href="#">Projects</a></li>
+                    <li class="hover:text-purple-700"><a href="#">Services</a></li>   
+                    <li class="hover:text-purple-700"><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+
+            <!-- Button, Input and user section/ Right Side -->
+            <div class="flex gap-5 items-center">
+                <!-- button hide in mobile -->
+                <button class=" hidden sm:block box-border border-none rounded-md bg-purple-700 px-3 py-1 hover:bg-gray-50 text-base md:text-lg text-gray-950 font-serif">Let's Talk</button>
+                <!-- input hide in mobile -->
+                 <div class="relative max-w-xs w-full sm:w-auto hidden sm:block">
+                    <input type="text" placeholder="Search.." class="box-border w-full pr-8 px-3 py-1 border-none rounded-md focus:outline-none focus:ring-2 focus:ring-gray-600 text-base md:text-lg">
+                    <i class="fa-solid fa-magnifying-glass text-gray-400 text-xl pointer-events-none absolute right-2 top-1/2 -translate-y-1/2"></i>
+                </div>
+                <i class="fa-solid fa-users text-3xl text-purple-700 hover:text-gray-50 cursor-pointer"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- hero section start -->
+
+    <section class="p-5 bg-gray-950">
+        <div class="container max-w-screen-xl px-4 mx-auto space-y-5">
+           <div class="flex justify-center mt-5 sm:mt-8 md:mt-12 lg:mt-16">
+                <div class="inline-flex gap-2 items-center justify-center px-4 py-1 border-2 rounded-full border-purple-700 bg-slate-950">
+                    <span class="h-2 w-2 bg-green-500 rounded-full"></span>
+                    <h2 class="text-base sm:text-lg font-serif ">Available for new projects</h2>
+                </div>
+           </div>
+           <div class="text-center">
+                <h2 class="mt-3 sm:mt-5 md:mt-7 lg:mt-10 text-base sm:text-sm md:text-3xl lg:text-5xl xl:text-6xl p-2 sm:p-3 md:p-5 lg:p-6 font-serif">I craft digital experiences</h2>
+                <h2 class=" text-base sm:text-sm md:text-3xl lg:text-5xl xl:text-6xl font-serif">that  <span class="text-purple-500">drive results</span></h2>
+                <p class="text-base sm:text-sm md:text-xl lg:text-2xl xl:text-3xl p-2 font-sans">Full-stack web developer specializing in modern React applications,</p>
+                <p class="text-base sm:text-sm md:text-xl lg:text-2xl xl:text-3xl font-sans"> seamless user experiences, and scalable backend solutions.</p>
+           </div>
+           <div class="flex items-center justify-center gap-10">
+                <button class=" mb-5 sm:mb-8 md:mb-12 lg:mb-16 bg-purple-500 px-3 py-1  md:px-10 md:py-3 rounded-lg text-lg font-sans hover:bg-gray-800 text-gray-100 mt-5 sm:mt-8 md:mt-10 lg:mt-16">View My Work</button>
+                <button class=" mb-5 sm:mb-8 md:mb-12 lg:mb-16 border-2 border-purple-500 px-3 py-1  md:px-10 md:py-3  rounded-lg text-lg font-sans hover:bg-gray-800 text-gray-100 mt-5 sm:mt-8 md:mt-10 lg:mt-16">Get In Touch</button>
+           </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+
+    <section class="p-5 bg-gray-900">
+        <div class="container max-w-screen-xl px-4 mx-auto space-y-5">
+            <div class="mt-5 sm:mt-8 md:mt-12 lg:mt-16">
+                <div class="flex flex-col justify-center items-center mb-5 sm:mb-8 md:mb-12 lg:mb-16">
+                    <h2 class="text-base sm:text-sm md:text-xl lg:text-2xl xl:text-4xl font-serif">Technical <span class="text-purple-500">Skills</span></h2>
+                    <p class="text-base sm:text-sm md:text-xl font-sans"> A comprehensive overview of my technical expertise across</p>
+                    <p class="text-base sm:text-sm md:text-xl font-sans">different domains of web development</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 justify-center items-center">
+                    <div class="inline-flex gap-3 items-center text-base sm:text-sm md:text-lg text-gray-50 font-sans">
+                        <i class="fa-solid fa-check text-green-500"></i>
+                        <p>Frontend Development</p>
+                    </div>
+                    <div class="inline-flex gap-3 items-center text-base sm:text-sm md:text-lg text-gray-50 font-sans">
+                        <i class="fa-solid fa-check text-green-500"></i>
+                        <p>Backend Development</p>
+                    </div>
+                    <div class="inline-flex gap-3 items-center text-base sm:text-sm md:text-lg text-gray-50 font-sans">
+                        <i class="fa-solid fa-check text-green-500"></i>
+                        <p>Apps Development</p>
+                    </div>
+                    <div class="inline-flex gap-3 items-center text-base sm:text-sm md:text-lg text-gray-50 font-sans">
+                        <i class="fa-solid fa-check text-green-500"></i>
+                        <p>Tools & Technologies</p>
+                    </div>
+                    <div class="inline-flex gap-3 items-center text-base sm:text-sm md:text-lg text-gray-50 font-sans">
+                        <i class="fa-solid fa-check text-green-500"></i>
+                        <p>Clean Code</p>
+                    </div>
+                    <div class="inline-flex gap-3 items-center text-base sm:text-sm md:text-lg text-gray-50 font-sans">
+                        <i class="fa-solid fa-check text-green-500"></i>
+                        <p>UI/UX Design</p>
+                    </div>
+                    <div class="inline-flex gap-3 items-center text-base sm:text-sm md:text-lg text-gray-50 font-sans">
+                        <i class="fa-solid fa-check text-green-500"></i>
+                        <p>Performance</p>
+                    </div>
+                    <div class="inline-flex gap-3 items-center text-base sm:text-sm md:text-lg text-gray-50 font-sans">
+                        <i class="fa-solid fa-check text-green-500"></i>
+                        <p>Software Development</p>
+                    </div>
+                </div>
+                <div class="mt-2 sm:mt-4 md:mt-6 lg:mt-9 p-2 sm:p-5 md:p-8 lg:p-10 xl:p-12 bg-gray-950 border-2 border-gray-800 rounded-xl grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-5">
+                   <!-- HTML Progrees Bar -->
+                    <div>
+                        <div class="flex justify-between">
+                            <div class="inline-flex gap-3 items-center">
+                                <i class="fa-brands fa-html5 text-base sm:text-sm md:text-xl text-white"></i>
+                                <h2 class="text-base sm:text-sm md:text-xl text-white font-sans">CSS</h2>
+                            </div>
+                            <p class="text-xl font-sans text-green-500">97%</p>
+                        </div>
+                        <div class="h-2 rounded-full bg-gray-50">
+                            <div class="h-2 w-[97%] rounded-full bg-green-500"></div>
+                        </div> 
+                   </div>
+                    <div>
+                        <div class="flex justify-between">
+                            <div class="inline-flex gap-3 items-center">
+                                <i class="fa-regular fa-file-code text-base sm:text-sm md:text-xl text-white"></i>
+                                <h2 class="text-base sm:text-sm md:text-xl text-white font-sans">Tailwind CSS</h2>
+                            </div>
+                            <p class="text-xl font-sans text-green-500">95%</p>
+                        </div>
+                        <div class="h-2 rounded-full bg-gray-50">
+                            <div class="h-2 w-[95%] rounded-full bg-blue-500"></div>
+                        </div>
+                   </div>
+                    <div>
+                        <div class="flex justify-between">
+                            <div class="inline-flex gap-3 items-center">
+                                <i class="fa-brands fa-java text-base sm:text-sm md:text-xl text-white"></i>
+                                <h2 class="text-base sm:text-sm md:text-xl text-white font-sans">Java Script</h2>
+                            </div>
+                            <p class="text-xl font-sans text-green-500">94%</p>
+                        </div>
+                        <div class="h-2 rounded-full bg-gray-50">
+                            <div class="h-2 w-[94%] rounded-full bg-yellow-700"></div>
+                        </div>
+                   </div>
+                    <div>
+                        <div class="flex justify-between">
+                            <div class="inline-flex gap-3 items-center">
+                                <i class="fa-brands fa-react text-base sm:text-sm md:text-xl text-white"></i>
+                                <h2 class="text-base sm:text-sm md:text-xl text-white font-sans">React</h2>
+                            </div>
+                            <p class="text-xl font-sans text-green-500">92%</p>
+                        </div>
+                        <div class="h-2 rounded-full bg-gray-50">
+                            <div class="h-2 w-[92%] rounded-full bg-red-700"></div>
+                        </div>
+                   </div>
+                    <div>
+                        <div class="flex justify-between">
+                            <div class="inline-flex gap-3 items-center">
+                                <i class="fa-brands fa-battle-net text-base sm:text-sm md:text-xl text-white"></i>
+                                <h2 class="text-base sm:text-sm md:text-xl text-white font-sans">Next.js</h2>
+                            </div>
+                            <p class="text-xl font-sans text-green-500">90%</p>
+                        </div>
+                        <div class="h-2 rounded-full bg-gray-50">
+                            <div class="h-2 w-[90%] rounded-full bg-orange-600"></div>
+                        </div>
+                   </div>
+                    <div>
+                        <div class="flex justify-between">
+                            <div class="inline-flex gap-3 items-center">
+                                <i class="fa-brands fa-github text-base sm:text-sm md:text-xl text-white"></i>
+                                <h2 class="text-base sm:text-sm md:text-xl text-white font-sans">Git Hub</h2>
+                            </div>
+                            <p class="text-xl font-sans text-green-500">88%</p>
+                        </div>
+                        <div class="h-2 rounded-full bg-gray-50">
+                            <div class="h-2 w-[88%] rounded-full bg-blue-500"></div>
+                        </div>
+                   </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 items-center">
+                    <div class="mt-1 sm:mt-2 md:mt-4 lg:mt-5 p-1 sm:p-3 md:p-5 lg:p-7 xl:p-8 flex flex-col items-center">
+                        <h2 class="text-base sm:text-sm md:text-xl lg:text-2xl xl:text-4xl text-purple-500 font-semibold">80+</h2>
+                        <p class="text-base sm:text-sm font-sans text-gray-100">Projects Completed</p>
+                    </div>
+                    <div class="mt-1 sm:mt-2 md:mt-4 lg:mt-5 p-1 sm:p-3 md:p-5 lg:p-7 xl:p-8 flex flex-col items-center">
+                        <h2 class="text-base sm:text-sm md:text-xl lg:text-2xl xl:text-4xl text-purple-500 font-semibold">6+</h2>
+                        <p class="text-base sm:text-sm font-sans text-gray-100">Years Experience</p>
+                    </div>
+                    <div class="mt-1 sm:mt-2 md:mt-4 lg:mt-5 p-1 sm:p-3 md:p-5 lg:p-7 xl:p-8 flex flex-col items-center">
+                        <h2 class="text-base sm:text-sm md:text-xl lg:text-2xl xl:text-4xl text-purple-500 font-semibold">150+</h2>
+                        <p class="text-base sm:text-sm font-sans text-gray-100">Happy Clients</p>
+                    </div>
+                    <div class="mt-1 sm:mt-2 md:mt-4 lg:mt-5 p-1 sm:p-3 md:p-5 lg:p-7 xl:p-8 flex flex-col items-center">
+                        <h2 class="text-base sm:text-sm md:text-xl lg:text-2xl xl:text-4xl text-purple-500 font-semibold">24/7</h2>
+                        <p class="text-base sm:text-sm font-sans text-gray-100">Support Available</p>
+                    </div>
+                </div>                
+            </div>
+        </div>
+    </section>
+
+    <section class="p-5 bg-gray-950">
+        <div class="container max-w-screen-xl px-4 mx-auto space-y-5">
+            <div class="flex flex-col items-center justify-center">
+                <h2 class="mt-3 sm:mt-4 md:mt-6 lg:mt-8 mb-3 sm:mb-4 md:mb-6 lg:mb-8 text-base sm:text-lg md:text-2xl font-sans">Why Choose Us</h2>
+                <h2 class="text-base sm:text-sm md:text-xl lg:text-2xl xl:text-4xl font-serif">The complete platform to <span class="text-purple-500">accelerate your success</span></h2>
+                <p class="text-base sm:text-sm md:text-xl font-sans">Join thousands of businesses who trust us to deliver exceptional results. Experience the</p>
+                <p class="text-base sm:text-sm md:text-xl font-sans">difference that comes with choosing the industry leader.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 items-center">
+                <div class="mt-1 sm:mt-2 md:mt-4 lg:mt-5 p-1 sm:p-3 md:p-5 lg:p-7 xl:p-8 flex flex-col items-center">
+                    <h2 class="text-base sm:text-sm md:text-xl lg:text-2xl xl:text-4xl text-purple-500 font-semibold">24/7</h2>
+                    <p class="text-base sm:text-sm md:text-lg lg:text-xl font-sans text-gray-100">Expert support</p>
+                    <p class="text-base sm:text-sm font-sans text-gray-100">Always here when you need us</p>
+                </div>
+                <div class="mt-1 sm:mt-2 md:mt-4 lg:mt-5 p-1 sm:p-3 md:p-5 lg:p-7 xl:p-8 flex flex-col items-center">
+                    <h2 class="text-base sm:text-sm md:text-xl lg:text-2xl xl:text-4xl text-purple-500 font-semibold">500K</h2>
+                    <p class="text-base sm:text-sm md:text-lg lg:text-xl font-sans text-gray-100">Happy customers</p>
+                    <p class="text-base sm:text-sm font-sans text-gray-100">rusted by businesses worldwide</p>
+                </div>
+                <div class="mt-1 sm:mt-2 md:mt-4 lg:mt-5 p-1 sm:p-3 md:p-5 lg:p-7 xl:p-8 flex flex-col items-center">
+                    <h2 class="text-base sm:text-sm md:text-xl lg:text-2xl xl:text-4xl text-purple-500 font-semibold">99.9%</h2>
+                    <p class="text-base sm:text-sm md:text-lg lg:text-xl font-sans text-gray-100">Uptime guarantee</p>
+                    <p class="text-base sm:text-sm font-sans text-gray-100">Enterprise-grade reliability</p>
+                </div>
+                <div class="mt-1 sm:mt-2 md:mt-4 lg:mt-5 p-1 sm:p-3 md:p-5 lg:p-7 xl:p-8 flex flex-col items-center">
+                    <h2 class="text-base sm:text-sm md:text-xl lg:text-2xl xl:text-4xl text-purple-500 font-semibold">98%</h2>
+                    <p class="text-base sm:text-sm md:text-lg lg:text-xl font-sans text-gray-100">Customer satisfaction</p>
+                    <p class="text-base sm:text-sm font-sans text-gray-100">Based on 10,000+ reviews</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div class="space-y-3 p-2 sm:p-4 md:p-6 border-2 border-gray-800 rounded-xl">
+                    <div class="flex gap-3 items-center ">
+                        <i class="fa-solid fa-shield-alt text-purple-500 text-lg md:text-2xl"></i>
+                        <h2 class="text-lg md:text-xl font-semibold italic">Enterprise Security</h2>
+                    </div>
+                        <p class="text-base sm:text-sm md:text-lg font-sans text-gray-100">Bank-level security with end-to-end encryption, SOC 2 compliance, and advanced threat protection.</p>
+                </div>
+                <div class="space-y-3 p-2 sm:p-4 md:p-6 border-2 border-gray-800 rounded-xl">
+                    <div class="flex gap-3 items-center ">
+                        <i class="fa-solid fa-bolt text-purple-500 text-lg md:text-2xl"></i>
+                        <h2 class="text-lg md:text-xl font-semibold italic">Lightning Fast Performance</h2>
+                    </div>
+                        <p class="text-base sm:text-sm md:text-lg font-sans text-gray-100">Experience blazing-fast speeds with our optimized infrastructure that delivers results 10x faster than competitors.</p>
+                </div>
+                <div class="space-y-3 p-2 sm:p-4 md:p-6 border-2 border-gray-800 rounded-xl">
+                    <div class="flex gap-3 items-center ">
+                        <i class="fa-solid fa-user-group text-purple-500 text-lg md:text-2xl"></i>
+                        <h2 class="text-lg md:text-xl font-semibold italic">Expert Support Team</h2>
+                    </div>
+                        <p class="text-base sm:text-sm md:text-lg font-sans text-gray-100">Get help from our certified experts available 24/7 via chat, email, or phone with average response time under 2 minutes.</p>
+                </div>
+                <div class="space-y-3 p-2 sm:p-4 md:p-6 border-2 border-gray-800 rounded-xl">
+                    <div class="flex gap-3 items-center ">
+                        <i class="fa-solid fa-chart-line text-purple-500 text-lg md:text-2xl"></i>
+                        <h2 class="text-lg md:text-xl font-semibold italic">Proven Results</h2>
+                    </div>
+                        <p class="text-base sm:text-sm md:text-lg font-sans text-gray-100">Our clients see an average 300% increase in productivity and 85% reduction in operational costs within 90 days.</p>
+                </div>
+                <div class="space-y-3 p-2 sm:p-4 md:p-6 border-2 border-gray-800 rounded-xl">
+                    <div class="flex gap-3 items-center ">
+                        <i class="fa-solid fa-clock text-purple-500 text-lg md:text-2xl"></i>
+                        <h2 class="text-lg md:text-xl font-semibold italic">Quick Implementation</h2>
+                    </div>
+                        <p class="text-base sm:text-sm md:text-lg font-sans text-gray-100">Get up and running in under 15 minutes with our streamlined onboarding process and migration tools.</p>
+                </div>
+                <div class="space-y-3 p-2 sm:p-4 md:p-6 border-2 border-gray-800 rounded-xl">
+                    <div class="flex gap-3 items-center ">
+                        <i class="fa-solid fa-award text-purple-500 text-lg md:text-2xl"></i>
+                        <h2 class="text-lg md:text-xl font-semibold italic">Industry Recognition</h2>
+                    </div>
+                        <p class="text-base sm:text-sm md:text-lg font-sans text-gray-100">Winner of 15+ industry awards including 'Best Innovation' and 'Customer Choice' for three consecutive years.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="p-5 bg-gray-900">
+        <div class="container max-w-screen-xl px-4 mx-auto text-center">
+            <div class="mt-3 sm:mt-6 md:mt-8 lg:mt-10">
+                <h2 class="text-sm sm:text-lg md:text-xl lg:text-3xl text-purple-500 font-sans">Trusted by industry leaders</h2>
+                <p class="text-base sm:text-sm md:text-lg lg:text-xl font-sans">See what our customers achieve with our platform</p>
+            </div>
+           <div class="mt-5 sm:mt-7 md:mt-10  grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="flex flex-col gap-1 justify-center items-center border-2 border-gray-800 rounded-xl p-3">
+                    <h2 class="text-sm sm:text-lg md:text-xl text-purple-500 font-sans">300% faster deployment</h2>
+                    <p class="text-base sm:text-sm md:text-lg lg:text-xl text-gray-100 font-sans">TechCorp</p>
+                    <p class="text-base md:text-sm text-gray-300 font-sans">"Transformed our entire workflow"</p>
+                </div>
+                <div class="flex flex-col gap-1 justify-center items-center border-2 border-gray-800 rounded-xl p-3">
+                    <h2 class="text-sm sm:text-lg md:text-xl text-purple-500 font-sans">300% faster deployment</h2>
+                    <p class="text-base sm:text-sm md:text-lg lg:text-xl text-gray-100 font-sans">TechCorp</p>
+                    <p class="text-base md:text-sm text-gray-300 font-sans">"Transformed our entire workflow"</p>
+                </div>
+                <div class="flex flex-col gap-1 justify-center items-center border-2 border-gray-800 rounded-xl p-3">
+                    <h2 class="text-sm sm:text-lg md:text-xl text-purple-500 font-sans">300% faster deployment</h2>
+                    <p class="text-base sm:text-sm md:text-lg lg:text-xl text-gray-100 font-sans">TechCorp</p>
+                    <p class="text-base md:text-sm text-gray-300 font-sans">"Transformed our entire workflow"</p>
+                </div>
+           </div>
+           <div class="container max-w-screen-xl px-4 mx-auto text-center bg-gray-950 mt-10 sm-mt-12 md:mt-16 lg:mt-20 rounded-xl shadow shadow-gray-700 ">
+                <div class="flex justify-between flex-wrap items-center m-2 sm:m-4 md:m-6 p-2 sm:p-4 md:p-6 gap-10">
+                    <div class="flex flex-col justify-start text-left max-w-xl">
+                        <div class="flex items-center gap-3 rounded-xl p-2 text-purple-600 mb-2">
+                            <i class="fa-solid fa-calendar-check"></i>
+                            <h2 class="text-sm sm:text-lg md:text-2xl font-sans" >30-Day Money-Back Guarantee</h2>
+                        </div>
+                        <div>
+                            <p class="text-base sm:text-sm md:text-lg lg:text-xl font-sans text-gray-300">Try our platform risk-free. If you're not completely satisfied, we'll refund every penny within 30 days.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-center gap-10">
+                        <button class=" bg-purple-500 px-2 py-1  md:px-3 md:py-2 rounded-lg text-lg font-sans hover:bg-gray-800 text-gray-100">View My Work</button>
+                        <button class=" border-2 border-purple-500 px-2 py-1  md:px-3 md:py-2  rounded-lg text-lg font-sans hover:bg-gray-800 text-gray-100">Get In Touch</button>
+                    </div>
+                </div>
+           </div>
+        </div>
+        <div class="container max-w-screen-xl px-4 mx-auto text-center mt-3 sm:mt-6 md:mt-8 lg:mt-10">
+            <div>
+                <h2 class="text-sm sm:text-lg md:text-xl lg:text-3xl text-purple-500 font-sans">Ready to transform your business?</h2>
+                <p class="mt-3 sm:mt-6 md:mt-8 lg:mt-10 text-base sm:text-sm md:text-lg lg:text-xl font-sans text-gray-300">Join the thousands of companies already using our platform to achieve</p>
+                <p class="text-base sm:text-sm md:text-lg lg:text-xl font-sans text-gray-300">extraordinary results. Get started today and see the difference.</p>
+            </div>
+            <div class="flex items-center justify-center gap-10 mt-2 sm:mt-4 md:mt-6 lg:mt-7">
+                <button class=" bg-purple-500 px-2 py-1  md:px-3 md:py-2 rounded-lg text-lg font-sans hover:bg-gray-800 text-gray-100">View My Work</button>
+                <button class=" border-2 border-purple-500 px-2 py-1  md:px-3 md:py-2  rounded-lg text-lg font-sans hover:bg-gray-800 text-gray-100">Get In Touch</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gdet In Touch  & Conversation section-->
+
+    <section class="p-5 bg-gray-950">
+        <div class="container max-w-screen-xl px-4 mx-auto">
+                <div class="text-center">
+                    <h2 class="text-base sm:text-lg md:text-xl lg:text-3xl text-purple-500 font-sans mt-3 sm:mt-6 md:mt-8 lg:mt-10">Let's build something <span class="text-white text-3xl font-semibold italic">extraordinary</span> together</h2>
+                    <p class="mt-3 sm:mt-6 md:mt-8 lg:mt-10 text-base md:text-lg lg:text-xl font-sans text-gray-300">I'm always excited to discuss new projects and</p>
+                    <p class="text-base md:text-lg lg:text-xl font-sans text-gray-300">opportunities. Whether you need a complete web application, performance</p>
+                    <p class="text-base md:text-lg lg:text-xl font-sans text-gray-300">optimization, or technical consultation, I'm here to help bring your vision to life.</p>
+                </div>
+
+
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">   
+                    <!--Get in Touch  -->
+                    <div class="space-y-3">
+                        <h2 class="text-blue-600 text-base sm:text-lg md:text-xl lg:text-2xl font-sans italic mb-3 p-2">Get in touch</h2>
+                        <div class="flex justify-between items-center border-2 border-gray-800 p-2 rounded-lg">
+                            <div class="flex gap-2 items-center ">
+                                <i class="fa-regular fa-envelope text-blue-800 text-base  md:text-lg"></i>
+                                <p class="text-base text-gray-600 font-sans">hello@digitaviser.com</p>
+                            </div>
+                            <div><i class="fa-solid fa-arrow-up-right-from-square text-base md:text-lg text-gray-600"></i></div>
+                        </div>
+                        <div class="flex justify-between items-center border-2 border-gray-800 p-2 rounded-lg">
+                            <div class="flex gap-2 items-center ">
+                                <i class="fa-brands fa-whatsapp text-blue-800 text-base md:text-lg"></i>
+                                <p class="text-base text-gray-600 font-sans">+447931732368</p>
+                            </div>
+                            <div><i class="fa-solid fa-arrow-up-right-from-square text-base  md:text-lg text-gray-600"></i></div>
+                        </div>
+                        <div class="flex justify-between items-center border-2 border-gray-800 p-2 rounded-lg">
+                            <div class="flex gap-2 items-center ">
+                                <i class="fa-brands fa-telegram text-blue-800 text-base md:text-lg"></i>
+                                <p class="text-base text-gray-600 font-sans">@ABsohelrana</p>
+                            </div>
+                            <div><i class="fa-solid fa-arrow-up-right-from-square text-base md:text-lg text-gray-600"></i></div>
+                        </div>
+                        <div class="flex justify-between items-center border-2 border-gray-800 p-2 rounded-lg">
+                            <div class="flex gap-2 items-center ">
+                                <i class="fa-brands fa-linkedin text-blue-800 text-base md:text-lg"></i>
+                                <p class="text-base sm:text-sm text-gray-600 font-sans">/absohel99</p>
+                            </div>
+                            <div><i class="fa-solid fa-arrow-up-right-from-square text-base md:text-lg text-gray-600"></i></div>
+                        </div>                        
+                        <div class="flex justify-between items-center border-2 border-gray-800 p-2 rounded-lg">
+                            <div class="flex gap-2 items-center ">
+                                <i class="fa-brands fa-github text-blue-800 text-base md:text-lg"></i>
+                                <p class="text-base sm:text-sm text-gray-600 font-sans">absranauk</p>
+                            </div>
+                            <div><i class="fa-solid fa-arrow-up-right-from-square text-base md:text-lg text-gray-600"></i></div>
+                        </div>                        
+                    </div>
+
+                    <!-- conversation section -->
+                     
+                    <div class="p-4 sm:p-5 md:p-12 lg:p-14  space-y-4">
+                        <div class="m-2 p-8 bg-gray-900 border-2 border-purple-950 rounded-lg">
+                            <div>
+                                <h2 class="text-blue-600 text-base sm:text-lg md:text-xl lg:text-2xl font-sans italic mb-3">Start a conversation</h2>
+                                <p class="text-base sm:text-sm md:text-lg lg:text-xl font-sans text-gray-300">Tell me about your project and I'll get back to you within 24 hours.</p>
+                            </div>
+
+                            <form>
+                            <div class="">
+                                    <div>
+                                        <label for="name" class="block text-base md:text-lg lg:text-xl font-sans text-gray-300">Name <span class="text-red-500">*</span></label>
+                                        <input type="text" id="name" name="name" required class=" text-green-500 w-full py-2 border border-gray-900
+                                        bg-gray-950 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-800 placeholder-gray-600 placeholder:text-sm placeholder:text-left" placeholder="Your Name">
+                                    </div>
+                                    <div class="">
+                                        <label for="email" class="block text-base md:text-lg lg:text-xl font-sans text-gray-300">Email <span class="text-red-500">*</span></label>
+                                        <input type="email" id="email" name="email" required class=" text-green-500 w-full py-2 border border-gray-900
+                                        bg-gray-950 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-800 placeholder-gray-600 placeholder:text-sm placeholder:text-left" placeholder="youremail@example.com">
+                                    </div>
+                            </div>
+
+                            <div>
+                                    <label for="project-type" class="block text-base md:text-lg lg:text-xl font-sans text-gray-300 ">Project Type <span class="text-red-500">*</span></label>
+                                    <input type="text" id="project-type" name="project-type" required class="w-full text-green-500 px-4 py-2 border border-gray-900
+                                    bg-gray-950 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-800 placeholder-gray-600 placeholder:text-sm" placeholder="e.g., E-commerce site, SaaS application, Portfolio">
+                                </div>
+                                <div>
+                                    <label for="project-details" class="block text-base md:text-lg lg:text-xl font-sans text-gray-300">Project Details * <span class="text-red-500">*</span></label>
+                                    <textarea id="project-details" name="project-details" required class="w-full text-green-500 px-4 py-2 border border-gray-900
+                                    bg-gray-950 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-800 placeholder-gray-600 placeholder:text-sm" placeholder="Tell me about your project goals, timeline, and any specific requirements..."></textarea>
+                                </div>
+                                <div class="border border-gray-900 p-3 w-full text-center bg-purple-500 text-gray-950 flex justify-center items-center text-xl font-thin rounded-lg">
+                                    <button type="submit"><i class="fa-solid fa-message pr-3"></i>Send Message</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </section>
+    
+    <!-- Footer Section -->
+
+    <section class="bg-gray-900 border-t-2 border-gray-500">
+        <div class="container max-w-screen-xl px-4 mx-auto mt-5">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 items-center justify-center p-5 sm:p-7 md:p-10 lg:p-12">
+
+                <!-- Card-1 -->
+
+                <div>
+                    <div class="flex gap-3 text-base md:text-lg text-purple-500 font-bold italic items-center">
+                        <i class="fa-solid fa-s">R</i>
+                        <p>AB Sohel Rana</p>
+                    </div>
+                    <div class="text-base md:text-lg text-gray-400 font-sans">
+                        <p>Full-stack developer crafting exceptional</p>
+                        <p>digital experiences with modern</p>
+                        <p>technologies.</p>
+                    </div>
+                    <div class=" text-blue-800 text-base  md:text-lg flex flex-row gap-3">
+                        <i class="fa-regular fa-envelope"></i>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <i class="fa-brands fa-telegram"></i>
+                        <i class="fa-brands fa-linkedin"></i>
+                        <i class="fa-brands fa-github"></i>
+                    </div>
+                </div>
+
+                <div class="text-left text-base md:text-lg text-gray-400 font-sans">
+                    <p class="text-base md:text-lg text-purple-500 font-bold">Services</p>
+                    <p>Web Development</p>
+                    <p>Mobile Apps</p>
+                    <p>E-commerce</p>
+                    <p>UI/UX Design</p>
+                    <p>API Development</p>
+                </div>
+                <div class="text-left text-base md:text-lg text-gray-400 font-sans">
+                    <p class="text-base md:text-lg text-purple-500 font-bold">Technologies</p>
+                    <p>React & Next.js</p>
+                    <p>TypeScript</p>
+                    <p>Node.js</p>
+                    <p>Python</p>
+                    <p>AWS & Vercel</p>
+                </div>
+                <div class="text-left text-base md:text-lg text-gray-400 font-sans">
+                    <p class="text-base md:text-lg text-purple-500 font-bold">Quick Links</p>
+                    <p>Portfolio</p>
+                    <p>Blog</p>
+                    <p>About</p>
+                    <p>Contact</p>
+                    <p>Resume</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- rights reserved -->
+
+    <section class="bg-gray-950">
+        <div class="container max-w-screen-xl px-4 mx-auto border-t-2 border-gray-300">
+            <div class="flex flex-row md:flex justify-between p-2 md:p-4 text-left text-base md:text-lg text-gray-400 font-sans">
+                <p>© 2024 John Doe. All rights reserved.</p>
+                <div class="flex gap-5">
+                    <p>Privacy Policy</p>
+                    <p>Terms of Service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Java Script -->
+    <script>
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('menu');
+
+        btn.addEventListener('click', () => {
+        menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
